@@ -12,10 +12,15 @@ O código inclui operações básicas como:
 ## 🧩 Saída esperada
 Ao rodar o programa, você verá:
 Nome 1
+
 Nome 2
+
 Nome 3
+
 Nome 4
+
 1
+
 true
 
 - Os nomes adicionados são exibidos um por um.
